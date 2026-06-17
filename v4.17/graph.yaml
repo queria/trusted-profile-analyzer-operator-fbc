@@ -45,6 +45,8 @@ entries:
     replaces: rhtpa-operator.v1.1.3
   - name: rhtpa-operator.v1.1.5
     replaces: rhtpa-operator.v1.1.4
+  - name: rhtpa-operator.v1.2.0
+    replaces: rhtpa-operator.v1.1.5
 ---
 schema: olm.template.basic
 entries:
